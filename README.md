@@ -1,86 +1,46 @@
-<!-- Header with gradient typing effect -->
-<h1 align="center">
-  Hi there 👋, I'm <span style="color:#309830;">Duy Dang</span>
-</h1>
-<h3 align="center">Middle AI Research Engineer @ NTQ | Deep Learning Researcher | Graduated @ UET - VNU Hanoi</h3>
+# Hi, I’m Duy 👋
 
----
+**Đặng Sỹ Duy** · AI researcher and engineer based in Hanoi, Vietnam
 
-<!-- Badges -->
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=tsun0193&label=Profile%20views&color=0e75b6&style=flat" alt="profile views" />
-  <a href="https://tsun0193.github.io/academic-portfolio/"><img src="https://img.shields.io/badge/Research%20Portfolio-3451B2?style=flat&logo=githubpages&logoColor=white" alt="Research Portfolio" /></a>
-  <a href="mailto:dduy193.cs@gmail.com"><img src="https://img.shields.io/badge/Email-Duy%20Dang-red?style=flat&logo=gmail"></a>
-  <a href="https://www.buymeacoffee.com/DuyDang"><img src="https://img.shields.io/badge/Support%20Me-Buy%20Me%20a%20Coffee-yellow?style=flat&logo=buymeacoffee"></a>
-</p>
+<a href="https://tsun0193.github.io/academic-portfolio/"><img src="https://img.shields.io/badge/Research%20Portfolio-3451B2?style=flat&logo=githubpages&logoColor=white" alt="Research Portfolio" /></a>
 
----
+[Publications](https://tsun0193.github.io/academic-portfolio/publications/) · [Projects](https://tsun0193.github.io/academic-portfolio/projects/) · [CV (PDF)](https://tsun0193.github.io/academic-portfolio/CV.pdf) · [Email](mailto:dduy193.cs@gmail.com)
 
-### 🚀 About Me  
-- 🧑‍💻 Middle **AI Research Engineer @ NTQ Solutions**  
-- 🎓 Senior at **UET – Vietnam National University Hanoi**  
-- 🔭 Currently working on **Graph Neural Networks, Deep Retrieval, and Multimodal Deep Learning**  
-- 🌱 Exploring **Generative AI, Multimodal AI, and Natural Language Processing**  
-- 👯 Open to collaborating on **AI-ML research projects**  
-- ⚡ Fun side: Bookworm 📚, piano learner 🎹, gym-goer 🏋️, and LoL ADC main 🎮  
+I study how AI models use brain MRI scans, clinical records, and genetic data to assess neurodegenerative diseases.
 
----
+- Which brain regions most influence a prediction?
+- How reliable is that prediction when a patient’s clinical or genetic data is missing?
 
-### 🌐 Connect with Me
-<p align="center">
-  <a href="https://kaggle.com/tsunn"><img src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/kaggle.svg" height="30" /></a>
-  <a href="https://codeforces.com/profile/doof_19o3"><img src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/codeforces.svg" height="30" /></a>
-  <a href="https://leetcode.com/tsunn"><img src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/leet-code.svg" height="30" /></a>
-  <a href="https://discord.gg/t.sunn"><img src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/discord.svg" height="30" /></a>
-</p>
+I’m looking for **MSc by Research opportunities starting in 2027**. If you work on medical imaging or multimodal learning, I’d love to [hear from you](mailto:dduy193.cs@gmail.com).
 
----
+## Selected research
 
-### 🧰 Languages & Tools  
+- **[NeuRL](https://tsun0193.github.io/academic-portfolio/projects/#neurl)** — I studied how agents cooperate to select which brain regions to examine for Alzheimer’s assessment under a limited budget. Accepted for a poster presentation at **WSDM Day 2027**. [Code](https://github.com/NeuroVietCH/NeuRL)
+- **[Multimodal learning for Alzheimer’s disease](https://tsun0193.github.io/academic-portfolio/projects/#alzheimers)** — I study how a model trained on several data sources can teach one that has access to fewer. I also contributed to [TRACE-MRI](https://tsun0193.github.io/academic-portfolio/publications/#alzheimers), which selects the next MRI region to examine. The manuscript is under review at CVPR 2027.
+- **[Brain tumor subtype classification](https://tsun0193.github.io/academic-portfolio/publications/#mediqa)** — As a joint first author, I helped combine NeuroVFM and GigaPath through LLM-guided distillation. Our team ranked **first among 92 submissions** at ImageCLEFmed 2026 MEDIQA-CORE Task 1 with a macro-F1 of 0.985.
 
-#### 🧠 Deep Learning & AI Frameworks
-<p align="center">
-  <img src="https://www.vectorlogo.zone/logos/pytorch/pytorch-icon.svg" width="40"/>
-  <img src="https://www.vectorlogo.zone/logos/tensorflow/tensorflow-icon.svg" width="40"/>
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" width="40"/> 
-  <img src="https://upload.wikimedia.org/wikipedia/commons/0/05/Scikit_learn_logo_small.svg" width="40"/> 
-  <img src="https://github.com/gilbarbara/logos/blob/main/logos/hugging-face-icon.svg" width="40"/>
-  <img src="https://avatars.githubusercontent.com/u/34347359?s=200&v=4" width="40" title="MONAI"/>
-  <img src="https://github.com/unslothai.png" width="40" title="Unsloth"/>
-</p>
+## Background
 
-#### ⚙️ MLOps, Backend & Cloud
-<p align="center">
-  <img src="https://github.com/gilbarbara/logos/blob/main/logos/fastapi-icon.svg" width="40"/> 
-  <img src="https://www.vectorlogo.zone/logos/docker/docker-icon.svg" width="40"/> 
-  <img src="https://www.vectorlogo.zone/logos/minioio/minioio-icon.svg" width="40" title="MinIO"/> 
-  <img src="https://www.vectorlogo.zone/logos/postgresql/postgresql-icon.svg" width="40"/>
-  <img src="https://www.vectorlogo.zone/logos/rabbitmq/rabbitmq-icon.svg" width="40"/>
-  <img src="https://cdn.worldvectorlogo.com/logos/redis.svg" width="40"/>
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nginx/nginx-original.svg" width="40"/>
-  <img src="https://www.vectorlogo.zone/logos/amazon_aws/amazon_aws-icon.svg" width="40"/>
-</p>
+- **AI Researcher** at the Data Science & Knowledge Technology Laboratory since 2026
+- **AI Engineer** at NTQ Solutions JSC since 2025
+- Previously an AI Research Assistant at RMIT University and Oraichain Labs
+- **B.Sc. in Computer Science (Honors)**, University of Engineering and Technology, Vietnam National University, Hanoi (2021–2025)
 
-#### 🧩 NLP & LLM Ecosystem
-<p align="center">
-  <img src="https://github.com/simple-icons/simple-icons/blob/master/icons/langchain.svg" width="40" title="LangChain"/>
-  <img src="https://github.com/simple-icons/simple-icons/blob/master/icons/openai.svg" width="40"/>
-  <img src="https://avatars.githubusercontent.com/u/63492953?s=200&v=4" width="40" title="Qwen"/>
-  <img src="https://avatars.githubusercontent.com/u/65504437?s=200&v=4" width="40" title="LlamaIndex"/>
-  <img src="https://avatars.githubusercontent.com/u/121283862?s=200&v=4" width="40" title="vLLM"/>
-</p>
+My earlier work includes [graph neural networks for blockchain anomaly detection](https://tsun0193.github.io/academic-portfolio/publications/#graphs) and [Vietnamese–English medical translation](https://tsun0193.github.io/academic-portfolio/publications/#translation).
 
-#### 🧠 Classic Stack
-<p align="center">
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" width="40"/> 
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" width="40"/> 
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/go/go-original.svg" width="40"/> 
-  <img src="https://www.vectorlogo.zone/logos/opencv/opencv-icon.svg" width="40"/>
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/git/git-original.svg" width="40"/> 
-  <img src="https://www.vectorlogo.zone/logos/linux/linux-icon.svg" width="40"/> 
-</p>
+## Tools
 
----
+- **Machine learning** · Python, PyTorch, MONAI, scikit-learn, Hugging Face, OpenCV
+- **Engineering** · FastAPI, Docker, PostgreSQL, Redis, Git, Linux
+
+## Outside research
+
+I enjoy reading, learning piano, lifting weights, and playing ADC in League of Legends.
+
+[Kaggle](https://kaggle.com/tsunn) · [Codeforces](https://codeforces.com/profile/doof_19o3) · [LeetCode](https://leetcode.com/tsunn) · [Buy me a coffee](https://www.buymeacoffee.com/DuyDang)
+
+<details>
+<summary>GitHub and competitive programming stats</summary>
 
 ### 📊 GitHub Stats  
 <div align="center">
@@ -97,17 +57,4 @@
   <img src="https://leetcard.jacoblin.cool/dduy193?theme=light&font=quicksand&ext=contest" alt="Leetcode stats"/>
 </p>
 
----
-
-### 📌 Pinned Projects
-<p align="center">
-  <a href="https://github.com/Tsun0193"><img src="https://github-readme-stats.vercel.app/api/pin/?username=Tsun0193&repo=Ragoooon&theme=radical" /></a>
-  <a href="https://github.com/Tsun0193"><img src="https://github-readme-stats.vercel.app/api/pin/?username=Tsun0193&repo=nixie&theme=dracula" /></a>
-</p>
-
----
-
-### ☕ Support Me  
-<p align="center">
-  <a href="https://www.buymeacoffee.com/Duy Dang"><img src="https://cdn.buymeacoffee.com/buttons/v2/default-yellow.png" height="50" width="210" alt="support" /></a>
-</p>
+</details>
