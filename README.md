@@ -129,7 +129,7 @@ My earlier work includes [graph neural networks for blockchain anomaly detection
 
 ### 📚 Outside research
 
-I enjoy reading, learning piano, lifting weights, and playing ADC in League of Legends.
+I enjoy reading and learning piano. I love pushing my limits in the gym and challenging myself across a variety of sports.
 
 <p align="center">
   <a href="https://tenor.com/vi/view/josh-hutcherson-whistle-josh-hutcherson-whistle-photo-gif-2010443057897968390"><img src="https://media1.tenor.com/m/G-aHTzMokwYAAAAd/josh-hutcherson-whistle.gif" width="300" alt="Josh Hutcherson Whistle meme" /></a>
