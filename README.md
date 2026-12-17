@@ -9,6 +9,7 @@
 <!-- Badges -->
 <p align="center">
   <img src="https://komarev.com/ghpvc/?username=tsun0193&label=Profile%20views&color=0e75b6&style=flat" alt="profile views" />
+  <a href="https://tsun0193.github.io/academic-portfolio/"><img src="https://img.shields.io/badge/Research%20Portfolio-3451B2?style=flat&logo=githubpages&logoColor=white" alt="Research Portfolio" /></a>
   <a href="mailto:dduy193.cs@gmail.com"><img src="https://img.shields.io/badge/Email-Duy%20Dang-red?style=flat&logo=gmail"></a>
   <a href="https://www.buymeacoffee.com/DuyDang"><img src="https://img.shields.io/badge/Support%20Me-Buy%20Me%20a%20Coffee-yellow?style=flat&logo=buymeacoffee"></a>
 </p>
